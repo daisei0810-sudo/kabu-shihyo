@@ -1,24 +1,24 @@
 ﻿indicator,target,data_quality,confidence_weight,best_lag_days,best_horizon_days,spearman_r_stationary,spearman_r_level,trend_confound,q_spearman,spearman_p_raw,freq,hit_rate,max_dd,sharpe,bs_significant,n_obs,effective_n,insufficient_history,low_n_flag,n_consistent_periods,rank,adopted,confidence_note,q_spearman_global
-xrp_price,xrp,verified,1.0,180,120,-0.4475,-0.3421,False,0.0,0.0,daily,0.667,-0.4092,0.611,False,1274,4.2,True,True,1,C,False,履歴不足: 実効独立サンプル≈4(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
-amm_tvl,xrp,verified,1.0,60,120,0.5269,0.4331,False,0.0,0.0,daily,0.167,-0.25,-0.17,False,785,4.4,True,True,0,D,False,履歴不足: 実効独立サンプル≈4(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
-stablecoin_tvl,xrp,verified,1.0,180,120,-0.824,0.8261,False,0.0,0.0,daily,0.375,-0.3052,-1.743,False,59,0.2,True,True,1,D,False,履歴不足: 実効独立サンプル≈0(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
-optical_module_demand,fujikura,proxy,0.5,180,90,-0.3367,0.2385,False,0.0,0.0,daily,0.7,-0.3801,1.252,True,697,2.6,True,False,0,C,False,履歴不足: 実効独立サンプル≈3(<10)→信頼不可; proxyデータ → 直接の因果性未確認,0.0
-optical_module_demand,murata,proxy,0.5,180,120,0.5215,0.2202,False,0.0,0.0,daily,0.75,-0.2702,0.901,False,667,2.2,True,True,0,C,False,履歴不足: 実効独立サンプル≈2(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
-sox_index,lasertec_rorze,proxy,0.5,180,90,-0.6211,-0.4168,False,0.0,0.0,daily,0.727,-0.5906,0.883,False,680,2.5,True,False,0,C,False,履歴不足: 実効独立サンプル≈3(<10)→信頼不可; proxyデータ → 直接の因果性未確認,0.0
-sox_index,kioxia,proxy,0.5,90,120,-0.8317,-0.7858,False,0.0,0.0,daily,0.8,-0.0909,2.627,True,339,1.6,True,True,0,C,False,履歴不足: 実効独立サンプル≈2(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
-robotics_peer_basket,harmonic,proxy,0.5,180,120,-0.5188,-0.3831,False,0.0,0.0,daily,0.5,-0.6876,-0.005,False,667,2.2,True,False,1,C,False,履歴不足: 実効独立サンプル≈2(<10)→信頼不可; proxyデータ → 直接の因果性未確認,0.0
-usdjpy_level,harmonic,proxy,0.5,60,120,-0.6007,-0.5063,False,0.0,0.0,daily,0.6,-0.1835,0.623,False,804,4.5,True,True,1,C,False,履歴不足: 実効独立サンプル≈4(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
+xrp_price,xrp,verified,1.0,180,120,-0.4453,-0.3406,False,0.0,0.0,daily,0.667,-0.4092,0.611,False,1274,4.2,True,True,1,C,False,履歴不足: 実効独立サンプル≈4(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
+amm_tvl,xrp,verified,1.0,60,120,0.527,0.4333,False,0.0,0.0,daily,0.167,-0.25,-0.17,False,786,4.4,True,True,0,D,False,履歴不足: 実効独立サンプル≈4(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
+stablecoin_tvl,xrp,verified,1.0,180,120,-0.8306,0.8256,False,0.0,0.0,daily,0.375,-0.3052,-1.743,False,60,0.2,True,True,1,D,False,履歴不足: 実効独立サンプル≈0(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
+optical_module_demand,fujikura,proxy,0.5,180,90,-0.3423,0.2347,False,0.0,0.0,daily,0.7,-0.3801,1.252,True,699,2.6,True,False,0,C,False,履歴不足: 実効独立サンプル≈3(<10)→信頼不可; proxyデータ → 直接の因果性未確認,0.0
+optical_module_demand,murata,proxy,0.5,180,120,0.5112,0.2222,False,0.0,0.0,daily,0.75,-0.2702,0.901,False,669,2.2,True,True,0,C,False,履歴不足: 実効独立サンプル≈2(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
+sox_index,lasertec_rorze,proxy,0.5,180,90,-0.6202,-0.4196,False,0.0,0.0,daily,0.727,-0.5906,0.883,False,682,2.5,True,False,0,C,False,履歴不足: 実効独立サンプル≈3(<10)→信頼不可; proxyデータ → 直接の因果性未確認,0.0
+sox_index,kioxia,proxy,0.5,90,120,-0.8345,-0.789,False,0.0,0.0,daily,0.8,-0.0909,2.627,True,341,1.6,True,True,0,C,False,履歴不足: 実効独立サンプル≈2(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
+robotics_peer_basket,harmonic,proxy,0.5,180,120,-0.5177,-0.3848,False,0.0,0.0,daily,0.5,-0.6876,-0.005,False,669,2.2,True,False,1,C,False,履歴不足: 実効独立サンプル≈2(<10)→信頼不可; proxyデータ → 直接の因果性未確認,0.0
+usdjpy_level,harmonic,proxy,0.5,60,120,-0.6005,-0.5028,False,0.0,0.0,daily,0.6,-0.1835,0.623,False,806,4.5,True,True,1,C,False,履歴不足: 実効独立サンプル≈4(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
 ism_mfg_pmi,harmonic,verified,1.0,180,60,-0.2098,-0.3181,False,0.0,0.0,monthly,0.5,-0.5401,-0.026,False,896,0.2,True,True,0,C,False,履歴不足: 実効独立サンプル≈0(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
 us_mfg_confidence_oecd,harmonic,verified,1.0,120,120,0.3428,-0.2768,False,0.0,0.0,monthly,0.5,0.0,,False,509,0.1,True,True,1,C,False,履歴不足: 実効独立サンプル≈0(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
-robotics_peer_basket,fanuc,proxy,0.5,90,90,-0.4291,-0.3897,False,0.0,0.0,daily,0.6,-0.4075,0.383,False,787,4.4,True,False,0,C,False,履歴不足: 実効独立サンプル≈4(<10)→信頼不可; proxyデータ → 直接の因果性未確認,0.0
-usdjpy_level,fanuc,proxy,0.5,30,90,-0.519,-0.4001,False,0.0,0.0,daily,0.833,-0.0156,1.912,True,863,7.2,True,True,0,C,False,履歴不足: 実効独立サンプル≈7(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
+robotics_peer_basket,fanuc,proxy,0.5,90,90,-0.4313,-0.3926,False,0.0,0.0,daily,0.6,-0.4075,0.383,False,789,4.4,True,False,0,C,False,履歴不足: 実効独立サンプル≈4(<10)→信頼不可; proxyデータ → 直接の因果性未確認,0.0
+usdjpy_level,fanuc,proxy,0.5,30,90,-0.5194,-0.3991,False,0.0,0.0,daily,0.833,-0.0156,1.912,True,865,7.2,True,True,0,C,False,履歴不足: 実効独立サンプル≈7(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
 ism_mfg_pmi,fanuc,verified,1.0,60,60,-0.2663,0.206,False,0.0,0.0,monthly,0.5,-0.3968,-0.96,False,896,0.4,True,True,1,C,False,履歴不足: 実効独立サンプル≈0(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
 us_mfg_confidence_oecd,fanuc,verified,1.0,7,30,-0.2376,-0.1924,False,0.0,0.0,monthly,0.5,0.0,,False,509,0.7,True,True,1,C,False,履歴不足: 実効独立サンプル≈1(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
-durable_goods_orders,fanuc,verified,1.0,90,120,0.3231,-0.2235,False,0.0,0.0,monthly,0.571,-0.322,0.498,False,1099,0.2,True,True,1,C,False,履歴不足: 実効独立サンプル≈0(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
-robotics_peer_basket,yaskawa,proxy,0.5,90,60,-0.2673,-0.2546,False,0.0,0.0,daily,0.455,-0.3274,0.547,False,817,5.4,True,False,0,D,False,履歴不足: 実効独立サンプル≈5(<10)→信頼不可; proxyデータ → 直接の因果性未確認,0.0
-usdjpy_level,yaskawa,proxy,0.5,60,120,-0.472,-0.3524,False,0.0,0.0,daily,0.4,-0.4128,0.285,False,804,4.5,True,True,0,D,False,履歴不足: 実効独立サンプル≈4(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
+durable_goods_orders,fanuc,verified,1.0,90,120,0.3204,-0.2236,False,0.0,0.0,monthly,0.571,-0.322,0.498,False,1101,0.2,True,True,1,C,False,履歴不足: 実効独立サンプル≈0(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
+robotics_peer_basket,yaskawa,proxy,0.5,90,60,-0.2698,-0.258,False,0.0,0.0,daily,0.455,-0.3274,0.547,False,819,5.5,True,False,0,D,False,履歴不足: 実効独立サンプル≈5(<10)→信頼不可; proxyデータ → 直接の因果性未確認,0.0
+usdjpy_level,yaskawa,proxy,0.5,60,120,-0.4724,-0.3487,False,0.0,0.0,daily,0.4,-0.4128,0.285,False,806,4.5,True,True,0,D,False,履歴不足: 実効独立サンプル≈4(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
 ism_mfg_pmi,yaskawa,verified,1.0,60,60,-0.4147,-0.3933,False,0.0,0.0,monthly,0.167,-0.5049,-1.194,False,896,0.4,True,True,0,D,False,履歴不足: 実効独立サンプル≈0(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
 us_mfg_confidence_oecd,yaskawa,verified,1.0,120,60,-0.432,-0.4428,False,0.0,0.0,monthly,0.5,0.0,,False,509,0.1,True,True,0,C,False,履歴不足: 実効独立サンプル≈0(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
-durable_goods_orders,yaskawa,verified,1.0,90,120,0.4741,0.2306,False,0.0,0.0,monthly,0.571,-0.506,0.42,False,1099,0.2,True,True,1,C,False,履歴不足: 実効独立サンプル≈0(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
+durable_goods_orders,yaskawa,verified,1.0,90,120,0.4705,0.2323,False,0.0,0.0,monthly,0.571,-0.506,0.42,False,1101,0.2,True,True,1,C,False,履歴不足: 実効独立サンプル≈0(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低,0.0
 us10y_yield,tesla,proxy,0.5,180,90,-0.301,-0.3925,False,0.0,0.0,daily,0.286,-0.7023,-0.182,False,732,2.7,True,True,1,D,False,履歴不足: 実効独立サンプル≈3(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
 quantum_peer_basket,quantinuum,proxy,0.5,30,120,0.3134,0.2346,False,0.0,0.0,daily,0.5,-0.1902,0.422,False,852,5.7,True,True,1,C,False,履歴不足: 実効独立サンプル≈6(<10)→信頼不可; 非重複イベント数 < 10 → 統計的信頼度低; proxyデータ → 直接の因果性未確認,0.0
