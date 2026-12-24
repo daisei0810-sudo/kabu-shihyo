@@ -1,14 +1,14 @@
 ﻿rank,company,name_ja,theme,thesis,expected_value,relative_momentum,risks,current_position,confidence_pct,data_quality,as_of
-1,nabtesco,ナブテスコ,robotics_fa,テーマスコア84(confidence 35%)、テーマ内相対モメンタム-5.6%(直近65営業日)、テーマrisk_level=0/3,84.1,-5.562781405464453,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.35,estimated,2026-12-23
-2,sumitomo_electric,住友電工,ai_datacenter,テーマスコア82(confidence 60%)、テーマ内相対モメンタム+14.0%(直近65営業日)、テーマrisk_level=0/3,82.0,13.964948739781828,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.6,estimated,2026-12-23
-3,nvidia,NVIDIA,ai_datacenter,テーマスコア82(confidence 60%)、テーマ内相対モメンタム-0.2%(直近65営業日)、テーマrisk_level=0/3,82.0,-0.21504182702824437,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.6,estimated,2026-12-23
-4,furukawa_electric,古河電工,ai_datacenter,テーマスコア82(confidence 60%)、テーマ内相対モメンタム-8.4%(直近65営業日)、テーマrisk_level=0/3,82.0,-8.438838362519995,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.6,estimated,2026-12-23
-5,towa,TOWA,semicap,テーマスコア74(confidence 55%)、テーマ内相対モメンタム+30.3%(直近65営業日)、テーマrisk_level=0/3,74.3,30.323975663509703,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.55,estimated,2026-12-23
-6,advantest,アドバンテスト,semicap,テーマスコア74(confidence 55%)、テーマ内相対モメンタム+15.2%(直近65営業日)、テーマrisk_level=0/3,74.3,15.248379915464685,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.55,estimated,2026-12-23
-7,shibaura,芝浦メカトロニクス,semicap,テーマスコア74(confidence 55%)、テーマ内相対モメンタム-9.9%(直近65営業日)、テーマrisk_level=0/3,74.3,-9.94147740682142,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.55,estimated,2026-12-23
-8,kokusai_electric,KOKUSAI ELECTRIC,semicap,テーマスコア74(confidence 55%)、テーマ内相対モメンタム-17.1%(直近65営業日)、テーマrisk_level=0/3,74.3,-17.052547902605255,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.55,estimated,2026-12-23
-9,ibm,IBM,quantum,テーマスコア73(confidence 25%)、テーマ内相対モメンタム+26.5%(直近65営業日)、テーマrisk_level=0/3,72.8,26.52665171447895,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.25,estimated,2026-12-23
-10,honeywell,Honeywell (Quantinuum 代理),quantum,テーマスコア73(confidence 25%)、テーマ内相対モメンタム+14.6%(直近65営業日)、テーマrisk_level=0/3,72.8,14.631274643183465,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.25,estimated,2026-12-23
-11,ionq,IonQ,quantum,テーマスコア73(confidence 25%)、テーマ内相対モメンタム-4.3%(直近65営業日)、テーマrisk_level=0/3,72.8,-4.337378464264971,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.25,estimated,2026-12-23
-12,rigetti,Rigetti,quantum,テーマスコア73(confidence 25%)、テーマ内相対モメンタム-15.8%(直近65営業日)、テーマrisk_level=0/3,72.8,-15.834813623004806,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.25,estimated,2026-12-23
-13,dwave,D-Wave,quantum,テーマスコア73(confidence 25%)、テーマ内相対モメンタム-35.6%(直近65営業日)、テーマrisk_level=0/3,72.8,-35.6170089135761,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.25,estimated,2026-12-23
+1,nabtesco,ナブテスコ,robotics_fa,テーマスコア82(confidence 35%)、テーマ内相対モメンタム-7.3%(直近65営業日)、テーマrisk_level=0/3,82.5,-7.307327606958519,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.35,estimated,2026-12-24
+2,sumitomo_electric,住友電工,ai_datacenter,テーマスコア81(confidence 60%)、テーマ内相対モメンタム+14.7%(直近65営業日)、テーマrisk_level=0/3,81.3,14.666031748606503,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.6,estimated,2026-12-24
+3,nvidia,NVIDIA,ai_datacenter,テーマスコア81(confidence 60%)、テーマ内相対モメンタム-2.3%(直近65営業日)、テーマrisk_level=0/3,81.3,-2.296812600063795,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.6,estimated,2026-12-24
+4,furukawa_electric,古河電工,ai_datacenter,テーマスコア81(confidence 60%)、テーマ内相対モメンタム-8.4%(直近65営業日)、テーマrisk_level=0/3,81.3,-8.429981656971982,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.6,estimated,2026-12-24
+5,towa,TOWA,semicap,テーマスコア74(confidence 55%)、テーマ内相対モメンタム+32.8%(直近65営業日)、テーマrisk_level=0/3,73.5,32.76860457866363,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.55,estimated,2026-12-24
+6,advantest,アドバンテスト,semicap,テーマスコア74(confidence 55%)、テーマ内相対モメンタム+12.6%(直近65営業日)、テーマrisk_level=0/3,73.5,12.607743051893559,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.55,estimated,2026-12-24
+7,shibaura,芝浦メカトロニクス,semicap,テーマスコア74(confidence 55%)、テーマ内相対モメンタム-8.8%(直近65営業日)、テーマrisk_level=0/3,73.5,-8.8023908862458,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.55,estimated,2026-12-24
+8,kokusai_electric,KOKUSAI ELECTRIC,semicap,テーマスコア74(confidence 55%)、テーマ内相対モメンタム-18.5%(直近65営業日)、テーマrisk_level=0/3,73.5,-18.47969167089924,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.55,estimated,2026-12-24
+9,ibm,IBM,quantum,テーマスコア71(confidence 25%)、テーマ内相対モメンタム+30.7%(直近65営業日)、テーマrisk_level=0/3,70.6,30.702757398059795,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.25,estimated,2026-12-24
+10,honeywell,Honeywell (Quantinuum 代理),quantum,テーマスコア71(confidence 25%)、テーマ内相対モメンタム+20.1%(直近65営業日)、テーマrisk_level=0/3,70.6,20.120569235580504,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.25,estimated,2026-12-24
+11,ionq,IonQ,quantum,テーマスコア71(confidence 25%)、テーマ内相対モメンタム-10.5%(直近65営業日)、テーマrisk_level=0/3,70.6,-10.467211697776525,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.25,estimated,2026-12-24
+12,rigetti,Rigetti,quantum,テーマスコア71(confidence 25%)、テーマ内相対モメンタム-22.3%(直近65営業日)、テーマrisk_level=0/3,70.6,-22.283006213951623,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.25,estimated,2026-12-24
+13,dwave,D-Wave,quantum,テーマスコア71(confidence 25%)、テーマ内相対モメンタム-38.2%(直近65営業日)、テーマrisk_level=0/3,70.6,-38.19367795749265,テーマrisk_level=0/3(risk_level_by_theme.csv参照),非保有,0.25,estimated,2026-12-24
