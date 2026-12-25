@@ -1,4 +1,4 @@
-const CACHE = 'kabu-202612240215';
+const CACHE = 'kabu-202612250210';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', e => {
