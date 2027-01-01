@@ -93,8 +93,8 @@ us10y_yield,tesla,above,30,9,13,True,0.0437,-0.0284,0.444,-0.5349,0.473,0.489,0.
 us10y_yield,tesla,above,60,7,13,True,0.0002,0.0348,0.714,-0.6838,0.001,0.001,0.9991,-0.2362,0.2319,False
 us10y_yield,tesla,above,90,6,13,True,-0.0147,-0.1829,0.333,-0.6499,-0.073,-0.107,0.9193,-0.2406,0.2303,False
 quantum_peer_basket,quantinuum,above,1,24,24,False,0.0021,0.0066,0.542,-0.1072,2.625,0.81,0.4262,-0.0029,0.0072,False
-quantum_peer_basket,quantinuum,above,7,23,24,False,-0.0023,-0.003,0.435,-0.2493,-0.434,-0.347,0.7319,-0.0154,0.0099,False
-quantum_peer_basket,quantinuum,above,30,12,24,False,0.0039,0.016,0.583,-0.3547,0.122,0.146,0.8869,-0.0426,0.0568,False
-quantum_peer_basket,quantinuum,above,60,9,24,True,-0.0104,-0.0167,0.333,-0.2659,-0.313,-0.458,0.6595,-0.0516,0.0318,False
-quantum_peer_basket,quantinuum,above,90,8,24,True,-0.0074,-0.0094,0.25,-0.2277,-0.166,-0.281,0.7866,-0.0549,0.0416,False
-quantum_peer_basket,quantinuum,above,120,7,24,True,0.0148,-0.0066,0.429,-0.1902,0.218,0.398,0.7047,-0.0473,0.0873,False
+quantum_peer_basket,quantinuum,above,7,24,24,False,-0.0011,-0.0022,0.458,-0.2493,-0.219,-0.179,0.8598,-0.0139,0.0105,False
+quantum_peer_basket,quantinuum,above,30,12,24,False,0.0039,0.016,0.583,-0.3547,0.122,0.146,0.8869,-0.0431,0.0576,False
+quantum_peer_basket,quantinuum,above,60,9,24,True,-0.0104,-0.0167,0.333,-0.2659,-0.313,-0.458,0.6595,-0.0513,0.0316,False
+quantum_peer_basket,quantinuum,above,90,8,24,True,-0.0074,-0.0094,0.25,-0.2277,-0.166,-0.281,0.7866,-0.0549,0.0415,False
+quantum_peer_basket,quantinuum,above,120,7,24,True,0.0148,-0.0066,0.429,-0.1902,0.218,0.398,0.7047,-0.0473,0.0867,False
